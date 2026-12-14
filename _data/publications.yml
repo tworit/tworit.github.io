@@ -1,4 +1,19 @@
 - year: 2026
+  published: December 2026
+  type: journal
+  slug: joint-retrieval
+  domain: Weather radar · inverse problems
+  title: Joint Retrieval of Radial Wind, Terminal Fall Velocity, and Median Diameter From Single-Polarization Fast-Scanning Weather Radar
+  authors: Tworit K. Dash, Hans Driessen, Oleg A. Krasnov, and Alexander G. Yarovoy
+  venue: IEEE Access
+  url: https://doi.org/10.1109/ACCESS.2026.3761035
+  link_label: DOI
+  summary: A likelihood-based inversion of short single-polarization Doppler spectra for wind and precipitation quantities, with latent microphysical parameters kept inside the forward model.
+  key_points:
+    - Derived geophysical quantities can remain stable even when the underlying drop-size parameters are weakly identifiable.
+    - Pooling several incoherent short records preserves useful spectral-shape information.
+    - The work separates what the model can fit from what the measurement can support as a credible output.
+- year: 2026
   published: 2026
   type: journal
   slug: beyond-doppler-dilemma
@@ -36,8 +51,8 @@
   title: Joint Estimation of Fall Velocity, Radial Wind, and Median Drop Diameter from Doppler Spectra of a Fast-Scanning Weather Radar
   authors: Tworit Dash, Oleg A. Krasnov, Hans Driessen, and Alexander G. Yarovoy
   venue: European Radar Conference (EuRAD)
-  url: https://www.eumwa.org/en/knowledge-centre/knowledge-centre.html?author=&doctype=&keyword=&page=1&year=
-  link_label: Proceedings
+  url: https://doi.org/10.23919/EuRAD69232.2026.11747746
+  link_label: DOI
   summary: A conference formulation for jointly estimating radial wind, terminal fall velocity, and median drop diameter from fast-scanning weather-radar Doppler spectra.
   key_points:
     - Wind and precipitation microphysics are treated within one spectral inverse problem.
@@ -50,8 +65,8 @@
   title: Vector Spherical Harmonics Reconstruction of Active Phased Array Radiation Patterns from Sparse Measurements
   authors: Máté L. Iványi, Tworit Dash, Yankı Aslan, Marco Spirito, Claire Migliaccio, Jean-Yves Dauvignac, Laurent Brochier, and Alexander Yarovoy
   venue: European Microwave Conference (EuMC)
-  url: https://www.eumwa.org/en/knowledge-centre/knowledge-centre.html?page=45
-  link_label: Proceedings
+  url: https://doi.org/10.23919/EuMC69230.2026.11748254
+  link_label: DOI
   summary: A vector-spherical-harmonic reconstruction of active phased-array radiation patterns from sparse angular measurements.
   key_points:
     - Measured array fields are represented in a physics-based spherical modal basis.
@@ -72,20 +87,19 @@
     - The measurements reveal simultaneous motion towards and away from the radar during developed fluidization.
     - The analysis determines when one local Doppler lobe is sufficient and when two distinct velocity contributions are supported by the data.
 - year: 2026
-  published: 3 August 2026
-  type: preprint
-  slug: joint-retrieval
-  domain: Weather radar · inverse problems
-  title: Joint Retrieval of Radial Wind, Terminal Fall Velocity, and Median Diameter From Single-Polarization Fast-Scanning Weather Radar
-  authors: Tworit K. Dash, Hans Driessen, Oleg A. Krasnov, and Alexander G. Yarovoy
-  venue: arXiv
-  url: https://arxiv.org/abs/2608.02364
-  link_label: arXiv
-  summary: A likelihood-based inversion of short single-polarization Doppler spectra for wind and precipitation quantities, with latent microphysical parameters kept inside the forward model.
+  published: 21 August 2026
+  type: conference
+  slug: ml-spherical-harmonics-mimo
+  domain: Antenna arrays · electromagnetics
+  title: Machine Learning-Assisted Prediction of Spherical Harmonics and Application to the Synthesis of Accurate MIMO Radar Patterns
+  authors: Nehir Berk Onat, Tworit Dash, Alexander G. Yarovoy, and Yankı Aslan
+  venue: XXXVIth URSI General Assembly and Scientific Symposium (URSI GASS)
+  url: https://doi.org/10.46620/URSIGASS26/IQPH7292
+  link_label: DOI
+  summary: A machine-learning-assisted spherical-harmonic model for predicting embedded element patterns and using them in mutual-coupling-aware MIMO radar array synthesis.
   key_points:
-    - Derived geophysical quantities can remain stable even when the underlying drop-size parameters are weakly identifiable.
-    - Pooling several incoherent short records preserves useful spectral-shape information.
-    - The work separates what the model can fit from what the measurement can support as a credible output.
+    - A neural model predicts spherical-wave coefficients that reconstruct the embedded element patterns of array elements.
+    - The predicted patterns are incorporated into array synthesis so the optimized MIMO pattern accounts for mutual coupling.
 - year: 2026
   published: May 2026
   type: conference
