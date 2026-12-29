@@ -108,10 +108,11 @@ title: Dr. Tworit Dash | Model-Based Inference Researcher
 </section>
 
 <section id="archive" class="section archive-section"><div class="shell">
-  <div class="section-heading split"><div><p class="kicker">06 / From the archive</p><h2>The same questions,<br>before the lab.</h2></div><p class="section-note">Selected writing from 2014 to 2019 about Ruby conferences, robots, Fourier transforms and my early work with inverse problems.</p></div>
+  <div class="section-heading split"><div><p class="kicker">06 / Beyond research</p><h2>Stories from the blog</h2></div><p class="section-note">From my first trip abroad for a Ruby conference to a very unlikely meeting in Oxford.</p></div>
   <div class="archive-grid">
-    <a class="archive-feature" href="{{ '/archive/ruby-chronicles/' | relative_url }}"><span class="archive-date">2014 · Field note</span><h3>Ruby Chronicles:<br>The Eurucamp Story</h3><p>My first international conference, my first technical talk, a robot in my luggage and many other first experiences.</p><span class="read-more">Read the story ↗</span></a>
+    <a class="archive-feature" href="{{ '/archive/meeting-roger-penrose/' | relative_url }}"><span class="archive-date">Oxford · October 2026</span><h3>How I met Sir Roger Penrose</h3><p>I had been telling my friends that it would be nice if I happened to see him in some park in Oxford. I was joking, of course.</p><span class="read-more">Read the story ↗</span></a>
     <div class="archive-stack">
+      <a href="{{ '/archive/ruby-chronicles/' | relative_url }}"><span>2014 · Travel</span><strong>Ruby Chronicles: The Eurucamp Story</strong><em>My first international talk →</em></a>
       <a href="{{ '/archive/svd-image-compression/' | relative_url }}"><span>2019 · Linear algebra</span><strong>Image compression with singular-value decomposition</strong><em>Inverse problems in the making →</em></a>
       <a href="{{ '/archive/atom-bot/' | relative_url }}"><span>2014 · Hardware</span><strong>Our Atom Bot</strong><em>Ruby, Raspberry Pi, Arduino, and a websocket →</em></a>
       <a href="{{ '/archive/dft-python/' | relative_url }}"><span>2014 · Signals</span><strong>DFT using basic Python and NumPy</strong><em>Understanding the transform by rebuilding it →</em></a>
