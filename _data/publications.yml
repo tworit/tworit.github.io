@@ -1,3 +1,88 @@
+- year: 2027
+  published: 2027
+  type: conference
+  status: Accepted
+  slug: 6g-isac
+  domain: Communication and sensing
+  title: "Context-Adaptive Resource Allocation for 6G ISAC"
+  authors: B. Xu, Y. Aslan, T. Dash, R. Litjens, and A. Yarovoy
+  venue: IEEE Vehicular Technology Conference (VTC)
+  summary: "How can a 6G system adapt its resources to the communication and sensing tasks at hand?"
+- year: 2027
+  published: 2027
+  type: conference
+  status: Submitted
+  slug: coupling-vsh
+  domain: Antenna arrays
+  title: "Mutual Coupling-Aware Prediction of Polarimetric Phased Array Radiation Patterns Using Vector Spherical Harmonics"
+  authors: W. Ibrahimi, M. L. Iványi, C. Zhao, Y. Aslan, G. Theis, T. Dash, and A. Yarovoy
+  venue: International Radar Symposium (IRS)
+  summary: "We use vector spherical harmonics to predict how coupling between elements affects polarimetric array patterns."
+- year: 2027
+  published: 2027
+  type: conference
+  status: Submitted
+  slug: sparse-beams
+  domain: Radar sensing
+  title: "Adaptive Placement of Sparse Phased Array Radar Beams for 2D Reflectivity Reconstruction"
+  authors: A. Pappas, T. Dash, A. Yarovoy, F. Fioranelli, S. Sardar, and M. Schleiss
+  venue: IEEE Radar Conference
+  summary: "Where should we point a limited number of beams to reconstruct a two-dimensional reflectivity field?"
+- year: 2026
+  published: 15 December 2026
+  type: preprint
+  status: Under review
+  slug: bias-aware-crb
+  domain: Radar sensing
+  title: "Bias-Aware Uncertainty for Doppler Weather Radar: Biased Cramér–Rao Lower Bounds for the Statistical Moments of a Gaussian Random Process"
+  authors: Tworit Dash and Alexander Yarovoy
+  venue: IEEE Geoscience and Remote Sensing Letters
+  summary: "Short radar records can introduce bias in Doppler moment estimates. How does that bias change the precision we can expect?"
+  url: https://arxiv.org/abs/2612.25441
+  link_label: arXiv
+  key_points:
+    - The analysis accounts for estimator bias when deriving lower bounds on variance.
+    - The bounds provide a reference for comparing Doppler moment estimators at finite sample sizes.
+- year: 2026
+  published: 2026
+  type: submitted
+  status: Under review
+  slug: polarimetric-whittle
+  domain: Radar sensing
+  title: "Finite-Record Debiased Whittle Estimation of Polarimetric and Doppler Moments for Alternating-Polarization Weather Radar"
+  authors: J. Heylen, T. Dash, Y. Aslan, and A. Yarovoy
+  venue: IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing
+  summary: "We study how to estimate polarimetric and Doppler moments when the radar alternates polarization over a short record."
+- year: 2026
+  published: 2026
+  type: submitted
+  status: Under review
+  slug: profile-ambiguity
+  domain: Radar sensing
+  title: "Towards a Cognitive Phased Array Weather Radar: Joint Profile Ambiguity and Identifiability in Angle-Doppler Retrievals"
+  authors: T. Dash, A. Pappas, F. Fioranelli, and A. Yarovoy
+  venue: IEEE Transactions on Radar Systems
+  summary: "When can different angle-Doppler profiles explain the same phased array measurements?"
+- year: 2026
+  published: 2026
+  type: submitted
+  status: Submitted
+  slug: wind-smoothing
+  domain: Radar sensing
+  title: "Bayesian Smoothing for Three-Dimensional Wind Retrieval from Rapid-Scan Single-Doppler Radar"
+  authors: A. Frizzera, T. Dash, and A. Yarovoy
+  venue: Journal of Atmospheric and Oceanic Technology
+  summary: "We study how Bayesian smoothing can help recover three wind components from a single radar measuring radial velocity."
+- year: 2026
+  published: 2026
+  type: submitted
+  status: Submitted
+  slug: vpr-scheduling
+  domain: Radar sensing
+  title: "How, Where and How Many? Uncertainty-Driven Beam Scheduling for Phased-Array Weather Radar: A VPR Case Study"
+  authors: A. Pappas, T. Dash, A. Yarovoy, F. Fioranelli, S. Sardar, and M. Schleiss
+  venue: IEEE Transactions on Radar Systems
+  summary: "How can uncertainty in the vertical profile of reflectivity guide the number and direction of radar beams?"
 - year: 2026
   published: December 2026
   type: journal
@@ -78,7 +163,8 @@
   domain: Industrial radar sensing · spectral estimation
   title: A Stochastic Doppler Sensing Framework for Range-Resolved Bidirectional Particle Dynamics in a Bubbling Fluidized Bed at 60 GHz
   authors: Tworit Dash, Dingyang Wang, Reddy Madhuri Manila, Wiebren de Jong, and Johan T. Padding
-  venue: arXiv
+  status: Under review
+  venue: IEEE Transactions on Instrumentation and Measurement
   url: https://arxiv.org/abs/2609.26494
   link_label: arXiv
   summary: A range-resolved statistical Doppler framework that uses a commercial 60 GHz radar to observe particle motion inside an optically opaque bubbling fluidized bed.
@@ -128,6 +214,16 @@
   key_points:
     - Range-Doppler measurements provide spatial and velocity information that pressure-drop measurements alone cannot resolve.
     - The work introduces radar sensing as a non-intrusive tool for monitoring dense gas-solid flows.
+- year: 2025
+  published: 2025
+  type: conference
+  status: Presentation
+  slug: ams-log-periodic
+  domain: Radar sensing
+  title: "Log-Periodic Sampling and Counter-Aliasing of Doppler Spectrum"
+  authors: T. Dash, H. Driessen, O. Krasnov, and A. Yarovoy
+  venue: 41st Conference on Radar Meteorology (AMS)
+  summary: "How does log-periodic sampling change the way aliases form in the Doppler spectrum?"
 - year: 2025
   published: 19 December 2025
   volume_year: IEEE GRSL, volume 23 (2026)
