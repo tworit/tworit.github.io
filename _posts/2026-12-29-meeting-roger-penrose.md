@@ -15,7 +15,7 @@ It still feels like I am in a dream! I had gone to Oxford hoping to get a good p
 
 I think I should start with a trip to Bhubaneswar which I made some 15 years ago.
 
-I was 16 then and lived in Nayagarh, Odisha. I had been nagging my father to buy me a book called *The Road to Reality*. Now, the book cost around ₹1,000, which was quite a lot of money in 2011, and to add to my father's problems, I couldn't find the book anywhere. We happened to be going to Bhubaneswar, some 90 km away (for some other work, of course), and I thought I would get it there for sure. I couldn't find it even at A. K. Mishra's.
+I was 16 then and lived in Nayagarh, Odisha. I had been nagging my father to buy me a book called *The Road to Reality*. It cost ₹1,000 back in 2011, which was quite a lot of money then (and now I see it costs more than ₹2,000!). To add to my father's problems, I couldn't find the book anywhere. We happened to be going to Bhubaneswar, some 90 km away (for some other work, of course), and I thought I would get it there for sure. I couldn't find it even at A. K. Mishra's.
 
 Ordering books online was quite a new thing for me then. Flipkart would deliver to Nayagarh, but how do you pay for the book? There was no cash on delivery for us, so I got a demand draft made, went to the post office, posted it to Flipkart and waited for my book to arrive.
 
