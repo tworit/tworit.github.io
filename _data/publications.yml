@@ -44,10 +44,12 @@
     - The analysis accounts for estimator bias when deriving lower bounds on variance.
     - The bounds provide a reference for comparing Doppler moment estimators at finite sample sizes.
 - year: 2026
-  published: 2026
-  type: submitted
+  published: 27 December 2026
+  type: preprint
   status: Under review
   slug: polarimetric-whittle
+  url: https://arxiv.org/abs/2612.43948
+  link_label: arXiv
   domain: Radar sensing
   title: "Finite-Record Debiased Whittle Estimation of Polarimetric and Doppler Moments for Alternating-Polarization Weather Radar"
   authors: J. Heylen, T. Dash, Y. Aslan, and A. Yarovoy
