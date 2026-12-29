@@ -1,0 +1,13 @@
+---
+layout: default
+title: Publications | Tworit Dash
+permalink: /publications/
+---
+<h1>Publications</h1>
+<p>Submitted includes manuscripts under review. Papers with a public preprint can appear in both lists.</p>
+  <div class="filterbar" role="group" aria-label="Filter publications"><button class="filter active" data-filter="all" aria-pressed="true">All <span>{{ site.data.publications | size }}</span></button><button class="filter" data-filter="journal" aria-pressed="false">Journals</button><button class="filter" data-filter="conference" aria-pressed="false">Conferences</button><button class="filter" data-filter="preprint" aria-pressed="false">Preprints</button><button class="filter" data-filter="submitted" aria-pressed="false">Submitted</button><button class="filter" data-filter="thesis" aria-pressed="false">Theses</button></div>
+  <div class="publication-list">{% assign grouped = site.data.publications | group_by: 'year' %}{% for year in grouped %}<div class="year-group" data-year-group><div class="year"><span>{{ year.name }}</span></div><div>{% for paper in year.items %}<article class="publication" id="{{ paper.slug }}" data-type="{{ paper.type }}" data-status="{{ paper.status }}"><div class="pub-meta"><span class="tag {{ paper.type }}">{{ paper.status | default: paper.type }}</span><span>{{ paper.venue }}</span><span>{{ paper.published }}</span></div><h3><button class="paper-title" type="button" data-paper-open>{{ paper.title }}</button></h3><p>{{ paper.authors }}</p><div class="paper-actions"><button class="paper-link paper-note-link" type="button" data-paper-open>Details <span aria-hidden="true">＋</span></button>{% if paper.url %}<a class="paper-link" href="{{ paper.url }}">{% if paper.link_label %}{{ paper.link_label }}{% else %}Publisher{% endif %} <span aria-hidden="true">↗</span></a>{% endif %}</div><div class="paper-detail" hidden><p class="dialog-domain">{{ paper.domain }}</p><h2>{{ paper.title }}</h2><p class="dialog-citation">{{ paper.authors }} · {{ paper.venue }} · {% if paper.status %}{{ paper.status }} · {% endif %}{{ paper.published }}{% if paper.volume_year %}<br>{{ paper.volume_year }}{% endif %}</p><p class="dialog-summary">{{ paper.summary }}</p>{% if paper.key_points %}<h3>Key messages</h3><ul>{% for point in paper.key_points %}<li>{{ point }}</li>{% endfor %}</ul>{% endif %}{% if paper.url %}<a class="button dialog-doi" href="{{ paper.url }}">Open native record <span aria-hidden="true">↗</span></a>{% endif %}</div></article>{% endfor %}</div></div>{% endfor %}</div>
+<dialog class="paper-dialog" id="paper-dialog">
+  <button class="dialog-close" type="button" aria-label="Close paper details">×</button>
+  <div class="dialog-content"></div>
+</dialog>

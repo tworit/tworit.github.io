@@ -11,4 +11,5 @@ permalink: /archive/
   <div class="archive-list">
     {% for post in site.posts %}<a href="{{ post.url | relative_url }}"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y' }}</time><strong>{{ post.title }}</strong><span>{{ post.archive_topic | default: 'Original blog' }} →</span></a>{% endfor %}
   </div>
+  <div class="beyond-strip"><p class="kicker">Beyond research</p><p>Conference speaker · hardware tinkerer · Ruby instructor · sketcher · cyclist · lifelong learner</p></div>
 </section>
